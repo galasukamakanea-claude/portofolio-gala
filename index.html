@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gala Genta Ramadhan | Portofolio</title>
+  <meta name="description" content="Portofolio Gala Genta Ramadhan, pelajar web yang sedang belajar HTML, CSS, dan JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="lewati" href="#utama">Lewati ke konten</a>
+
+  <header class="header">
+    <div class="header__isi">
+      <a class="logo" href="#perkenalan" aria-label="Gala Genta Ramadhan, ke awal halaman">Gala<span>.</span></a>
+
+      <nav id="menu" class="menu" aria-label="Menu utama">
+        <a href="#perkenalan">Perkenalan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#proyek">Proyek</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header__aksi">
+        <button id="tombolSuara" class="ikon-tombol" type="button" aria-label="Nyalakan suara" aria-pressed="false">🔇</button>
+        <button id="tombolTema" class="ikon-tombol" type="button" aria-label="Aktifkan mode gelap" aria-pressed="false">
+          <svg class="ikon ikon--bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="ikon ikon--matahari" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button id="tombolMenu" class="ikon-tombol ikon-tombol--menu" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+          <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="utama">
+    <!-- PERKENALAN -->
+    <section id="perkenalan" class="hero">
+      <div class="wadah hero__isi">
+        <div class="hero__teks">
+          <p id="sapaan" class="hero__sapaan" aria-live="polite">Halo, selamat datang</p>
+          <h1 id="namaLengkap" class="hero__nama">Gala Genta Ramadhan</h1>
+          <img class="foto-profil" src="foto.jpg" alt="Foto Gala Genta Ramadhan">
+          <p id="peran" class="hero__peran"></p>
+          <div class="hero__tombol">
+            <a class="tombol tombol--utama" href="#proyek">Lihat proyek</a>
+            <a class="tombol tombol--garis" href="#kontak">Hubungi saya</a>
+          </div>
+        </div>
+
+        <aside class="jam-kartu" aria-label="Contoh sapaan berdasarkan jam">
+          <p class="jam-kartu__label">Waktu sekarang</p>
+          <p id="jamContoh" class="jam-kartu__jam">00.00</p>
+          <p id="waktuNama" class="jam-kartu__waktu">Pagi</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAKTA SINGKAT -->
+    <section class="fakta" aria-label="Fakta singkat">
+      <div class="wadah fakta__grid">
+        <div class="fakta__item"><strong>1</strong><span>Proyek selesai</span></div>
+        <div class="fakta__item"><strong>3</strong><span>Bahasa dipelajari</span></div>
+        <div class="fakta__item"><strong>SMK</strong><span>Tempat belajar</span></div>
+        <div class="fakta__item"><strong>99%</strong><span>Semangat belajar</span></div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="bagian">
+      <div class="wadah bagian__grid">
+        <div>
+          <h2 class="judul">Tentang saya</h2>
+          <p id="tentangTeks" class="tentang__teks"></p>
+        </div>
+        <div>
+          <h3 class="subjudul">Keahlian yang sedang saya latih</h3>
+          <ul id="daftarKeahlian" class="keahlian"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="proyek" class="bagian bagian--alt">
+      <div class="wadah">
+        <h2 class="judul">Proyek</h2>
+        <p class="bagian__intro">Beberapa hal yang sudah saya bangun selama belajar web.</p>
+        <div id="daftarProyek" class="kartu-grid"></div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="bagian">
+      <div class="wadah bagian__grid">
+        <div>
+          <h2 class="judul">Kontak</h2>
+          <p class="tentang__teks">Ada pertanyaan atau ingin berdiskusi? Kirim pesan lewat form ini atau langsung ke email saya.</p>
+          <p class="kontak__email">Email: <a id="emailLink" href="#">email</a></p>
+
+          <!-- Sosial media -->
+          <ul class="sosial">
+            <li><a href="https://instagram.com/galaagakhitam16" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://tiktok.com/@galagentaramadhan3" target="_blank" rel="noopener">TikTok</a></li>
+            <li><a href="https://wa.me/623143221976?text=Halo%20Gala%2C%20saya%20lihat%20portofolio%20kamu" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+
+          <!-- Tech Stack (di bawah sosial media) -->
+          <div class="tech">
+            <h3 class="tech__judul"><span>01 —</span> Tech Stack</h3>
+            <p class="tech__intro">Teknologi yang sedang saya pelajari dan gunakan.</p>
+            <ul class="tech__daftar">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+          
+          <!-- Let's Connect (di bawah Tech Stack) -->
+          <div class="tech">
+            <h3 class="tech__judul"><span>02 —</span> Let's Connect</h3>
+            <p class="tech__intro">Terbuka untuk berbagi ide, belajar bersama, dan berdiskusi seputar teknologi.</p>
+          </div>
+        </div>
+
+        <form id="formKontak" class="form" novalidate>
+          <div class="field">
+            <label for="inputNama">Nama</label>
+            <input id="inputNama" name="nama" type="text" autocomplete="name" aria-describedby="errNama">
+            <p id="errNama" class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="inputEmail">Email</label>
+            <input id="inputEmail" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="errEmail">
+            <p id="errEmail" class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="inputPesan">Pesan</label>
+            <textarea id="inputPesan" name="pesan" rows="5" aria-describedby="errPesan"></textarea>
+            <p id="errPesan" class="field__error" role="alert"></p>
+          </div>
+          <button class="tombol tombol--utama" type="submit">Kirim pesan</button>
+          <p id="statusForm" class="form__status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah">
+      <p>&copy; <span id="tahun"></span> <span id="namaFooter">Gala Genta Ramadhan</span>. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
